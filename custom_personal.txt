@@ -3,6 +3,21 @@
 ! Last updated: 2026-12-31
 
 ! =====================================================================
+! Global rules (all sites)
+! =====================================================================
+! SNS share links (Bluesky / Threads)
+##a[href*="bsky.app/intent/compose"]
+##a[href*="threads.net/intent/post"]
+! Google preferred sources banners
+##.preferred-sources-microcopy
+##a[href*="google.com/preferences/source"]
+##figure:has(a[href*="google.com/preferences/source"])
+! App store download badges
+##figure:has(img[alt*="Google Play"])
+##figure:has(img[alt*="AppStore"])
+##figure:has(img[alt*="App Store"])
+
+! =====================================================================
 ! togetter.com (PC + Mobile UA)
 ! =====================================================================
 togetter.com##.ad_list_top
@@ -51,18 +66,7 @@ inoreader.com##.top_notification
 inoreader.com##div[style*="/cdn/promos/"]
 
 ! =====================================================================
-! jetstream.blog
+! jetstream.blog (site-specific wrappers)
 ! =====================================================================
-! SNS share buttons (Twitter/X, Bluesky, Threads, Facebook, LINE, etc.)
 jetstream.blog##ul.snsbtniti2
-jetstream.blog##a[href*="bsky.app/intent/compose"]
-jetstream.blog##a[href*="threads.net/intent/post"]
-! Google preferred sources / Google News follow banners
-jetstream.blog##.preferred-sources-microcopy
-jetstream.blog##a[href*="google.com/preferences/source"]
-jetstream.blog##figure:has(a[href*="google.com/preferences/source"])
 jetstream.blog##figure:has(a[href*="/google-news-follow"])
-! App store download badges
-jetstream.blog##figure:has(img[alt*="Google Play"])
-jetstream.blog##figure:has(img[alt*="AppStore"])
-jetstream.blog##figure:has(img[alt*="App Store"])
