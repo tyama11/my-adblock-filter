@@ -36,9 +36,7 @@ togetter.com##.amazon_sale_box
 togetter.com##.list_box.type_amazon
 togetter.com##.bosyu_banner.boost_banner
 togetter.com##.follow_me_box
-togetter.com###fixed_social_footer
-togetter.com##:matches-css-before(content):has-text(みんなのコメント)
-togetter.com##:has-text(ログインしてコメントしよう)
+togetter.com###fixed_social_footertogetter.com###comment-box-portal
 togetter.com##:matches-attr(aria-label=/した/)
 togetter.com##footer
 togetter.com##footer nav
