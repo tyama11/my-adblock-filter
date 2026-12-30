@@ -1,0 +1,42 @@
+[Adblock Plus 2.0]
+! Title: Personal Adblock Filter (Custom Only)
+! Last updated: 2026-12-31
+
+! =====================================================================
+! togetter.com (PC + Mobile UA)
+! =====================================================================
+togetter.com##.ad_list_top
+togetter.com##.ad_custom
+togetter.com##.ad_rectangle
+togetter.com###ad_overlay
+togetter.com###ad_list_bottom
+togetter.com##.lazy-dfp
+togetter.com##[id^="tg_pc_"]
+togetter.com##[id^="TG_PC_"]
+togetter.com##[id^="tg_sp_"]
+togetter.com##[id^="TG_SP_"]
+togetter.com###appdl_header
+togetter.com##.amazon_promo
+togetter.com##.list_box.type_amazon
+togetter.com##.bosyu_banner.boost_banner
+
+||securepubads.g.doubleclick.net^$domain=togetter.com
+||googleads.g.doubleclick.net^$domain=togetter.com
+||pagead2.googlesyndication.com^$domain=togetter.com
+||tpc.googlesyndication.com^$domain=togetter.com
+||imasdk.googleapis.com^$domain=togetter.com
+||ep1.adtrafficquality.google^$domain=togetter.com
+||pubmatic.com^$domain=togetter.com
+||geniee.jp^$domain=togetter.com
+||criteo.com^$domain=togetter.com
+||microad.jp^$domain=togetter.com
+||zucks.net^$domain=togetter.com
+||zucks.net.zimg.jp^$domain=togetter.com
+||adsrvr.org^$domain=togetter.com
+||impressions.onelink.me^$domain=togetter.com
+
+! =====================================================================
+! inoreader.com
+! =====================================================================
+inoreader.com##.top_notification
+inoreader.com##div[style*="/cdn/promos/"]
