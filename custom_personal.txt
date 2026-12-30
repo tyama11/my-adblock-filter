@@ -49,3 +49,20 @@ togetter.com###fixed_social_footer
 ! =====================================================================
 inoreader.com##.top_notification
 inoreader.com##div[style*="/cdn/promos/"]
+
+! =====================================================================
+! jetstream.blog
+! =====================================================================
+! SNS share buttons (Twitter/X, Bluesky, Threads, Facebook, LINE, etc.)
+jetstream.blog##ul.snsbtniti2
+jetstream.blog##a[href*="bsky.app/intent/compose"]
+jetstream.blog##a[href*="threads.net/intent/post"]
+! Google preferred sources / Google News follow banners
+jetstream.blog##.preferred-sources-microcopy
+jetstream.blog##a[href*="google.com/preferences/source"]
+jetstream.blog##figure:has(a[href*="google.com/preferences/source"])
+jetstream.blog##figure:has(a[href*="/google-news-follow"])
+! App store download badges
+jetstream.blog##figure:has(img[alt*="Google Play"])
+jetstream.blog##figure:has(img[alt*="AppStore"])
+jetstream.blog##figure:has(img[alt*="App Store"])
