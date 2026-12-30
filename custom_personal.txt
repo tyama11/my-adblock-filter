@@ -94,12 +94,6 @@ syosetu.com##.c-novelpoint
 syosetu.com###hyouka
 
 ! Kakuyomu - 作家へのギフト・サポーター表示を非表示
-! 作家にギフトを贈る関連
-kakuyomu.jp##:has-text(作家にギフトを贈る)
-! サポーター関連
-kakuyomu.jp##:has-text(新しいサポーター)
-! ★で称える関連
-kakuyomu.jp##:has-text(★で称える)
-! おすすめレビュー案内
-kakuyomu.jp##:has-text(この小説のおすすめレビューを見る)
+kakuyomu.jp##.episodeFooter-section
 kakuyomu.jp##.js-cheer-recommendation-container
+kakuyomu.jp##.widget-shareButtonIcons
