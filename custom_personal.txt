@@ -27,6 +27,7 @@ togetter.com###header form.search_input
 ! ログイン / 会員登録
 togetter.com###header a.with_login
 togetter.com##.ad_rectangle:has(> #tg_pc_right_fixed)
+togetter.com###comments-summary-portal
 togetter.com##.ad_list_top
 togetter.com##.ad_custom
 togetter.com##.ad_rectangle
