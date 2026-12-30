@@ -92,3 +92,5 @@ syosetu.com##a[href*="/ihantsuhou/input/"]
 syosetu.com##.p-novelpoint
 syosetu.com##.c-novelpoint
 syosetu.com###hyouka
+
+kakuyomu.jp##.js-cheer-recommendation-container
