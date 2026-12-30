@@ -17,8 +17,11 @@ togetter.com##[id^="tg_sp_"]
 togetter.com##[id^="TG_SP_"]
 togetter.com###appdl_header
 togetter.com##.amazon_promo
+togetter.com##.amazon_sale_box
 togetter.com##.list_box.type_amazon
 togetter.com##.bosyu_banner.boost_banner
+togetter.com##.follow_me_box
+togetter.com###fixed_social_footer
 
 ||securepubads.g.doubleclick.net^$domain=togetter.com
 ||googleads.g.doubleclick.net^$domain=togetter.com
@@ -26,9 +29,15 @@ togetter.com##.bosyu_banner.boost_banner
 ||tpc.googlesyndication.com^$domain=togetter.com
 ||imasdk.googleapis.com^$domain=togetter.com
 ||ep1.adtrafficquality.google^$domain=togetter.com
+||googletagmanager.com^$domain=togetter.com
 ||pubmatic.com^$domain=togetter.com
 ||geniee.jp^$domain=togetter.com
 ||criteo.com^$domain=togetter.com
+||rubiconproject.com^$domain=togetter.com
+||openx.net^$domain=togetter.com
+||socdm.com^$domain=togetter.com
+||casalemedia.com^$domain=togetter.com
+||yieldone.com^$domain=togetter.com
 ||microad.jp^$domain=togetter.com
 ||zucks.net^$domain=togetter.com
 ||zucks.net.zimg.jp^$domain=togetter.com
