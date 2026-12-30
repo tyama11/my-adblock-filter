@@ -70,3 +70,17 @@ inoreader.com##div[style*="/cdn/promos/"]
 ! =====================================================================
 jetstream.blog##ul.snsbtniti2
 jetstream.blog##figure:has(a[href*="/google-news-follow"])
+
+! =====================================================================
+! syosetu.com (小説家になろう)
+! =====================================================================
+! Review / impression forms and jump link
+syosetu.com###review
+syosetu.com###impression
+syosetu.com##.c-novel-feedback-form
+syosetu.com##.p-reaction__jumpnav
+! "Also read by bookmark users" recommendation box
+syosetu.com##.p-recommend
+! Ad slots & Narou Pass PR link
+syosetu.com##.c-ad
+syosetu.com##.p-up-naroupass-prlink
