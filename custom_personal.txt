@@ -113,4 +113,4 @@ kakuyomu.jp##div#react-mount
 kakuyomu.jp##section#episodeFooter-workReview
 kakuyomu.jp##p#episodeFooter-workReview-seeMore
 kakuyomu.jp##section#episodeFooter-workTags
-
+kakuyomu.jp###globalFooter
