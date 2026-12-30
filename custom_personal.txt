@@ -94,9 +94,20 @@ syosetu.com##.c-novelpoint
 syosetu.com###hyouka
 
 ! Kakuyomu - 作家へのギフト・サポーター表示を非表示
-kakuyomu.jp##.episodeFooter-section
-kakuyomu.jp##.js-cheer-recommendation-container
+! =====================================
+! Kakuyomu - Episode page
+! Brave Shields custom filters
+! =====================================
+kakuyomu.jp###episode-bottomAd-PC
+kakuyomu.jp###episodeFooter-cheerSection
+kakuyomu.jp###js-ad-episode-pc-1
+kakuyomu.jp###js-ad-episode-pc-2
+kakuyomu.jp###js-ad-episode-pc-3
 kakuyomu.jp##.widget-shareButtonIcons
+kakuyomu.jp##.widget-cheerCommentsForm-share
+kakuyomu.jp###episodeFooter-cheers
+kakuyomu.jp###episodeFooter-cheerComments
+kakuyomu.jp###episodeFooter-typoReports-panel
 
 ! Togetter：コメント欄・ログイン案内・フッターを非表示
 togetter.com##:matches-css-before(content):has-text(みんなのコメント)
