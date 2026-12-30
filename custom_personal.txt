@@ -86,3 +86,9 @@ syosetu.com##.c-ad
 syosetu.com##.p-up-naroupass-prlink
 syosetu.com##.p-new-impression
 syosetu.com##.p-reaction
+syosetu.com##.c-novel-attention
+syosetu.com##a[href*="/novelreport/input/"]
+syosetu.com##a[href*="/ihantsuhou/input/"]
+syosetu.com##.p-novelpoint
+syosetu.com##.c-novelpoint
+syosetu.com###hyouka
