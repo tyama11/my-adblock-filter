@@ -84,3 +84,5 @@ syosetu.com##.p-recommend
 ! Ad slots & Narou Pass PR link
 syosetu.com##.c-ad
 syosetu.com##.p-up-naroupass-prlink
+syosetu.com##.p-new-impression
+syosetu.com##.p-reaction
