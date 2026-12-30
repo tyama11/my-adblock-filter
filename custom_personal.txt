@@ -105,12 +105,11 @@ syosetu.com##.p-novelpoint
 syosetu.com##.c-novelpoint
 syosetu.com###hyouka
 
-! Kakuyomu - 作家へのギフト・サポーター表示を非表示
-! =====================================
-! Kakuyomu - Episode page
-! =====================================
-kakuyomu.jp##div#react-mount
-kakuyomu.jp##section#episodeFooter-workReview
-kakuyomu.jp##p#episodeFooter-workReview-seeMore
-kakuyomu.jp##section#episodeFooter-workTags
+! カクヨム：サイトのフッター
 kakuyomu.jp###globalFooter
+! カクヨム：書籍の宣伝
+kakuyomu.jp###react-mount-episode-footer-publication
+! カクヨム：応援エリア全体
+kakuyomu.jp###episodeFooter-cheerSection
+! カクヨム：アプリで次のエピソードを読む
+kakuyomu.jp###contentMain-readNextEpisodeWithApp
