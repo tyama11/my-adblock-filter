@@ -37,6 +37,12 @@ togetter.com##.list_box.type_amazon
 togetter.com##.bosyu_banner.boost_banner
 togetter.com##.follow_me_box
 togetter.com###fixed_social_footer
+togetter.com##:matches-css-before(content):has-text(みんなのコメント)
+togetter.com##:has-text(ログインしてコメントしよう)
+togetter.com##:matches-attr(aria-label=/した/)
+togetter.com##footer
+togetter.com##footer nav
+togetter.com##footer [class*="copyright"]
 
 ||securepubads.g.doubleclick.net^$domain=togetter.com
 ||googleads.g.doubleclick.net^$domain=togetter.com
@@ -96,23 +102,9 @@ syosetu.com###hyouka
 ! Kakuyomu - 作家へのギフト・サポーター表示を非表示
 ! =====================================
 ! Kakuyomu - Episode page
-! Brave Shields custom filters
 ! =====================================
-kakuyomu.jp###episode-bottomAd-PC
-kakuyomu.jp###episodeFooter-cheerSection
-kakuyomu.jp###js-ad-episode-pc-1
-kakuyomu.jp###js-ad-episode-pc-2
-kakuyomu.jp###js-ad-episode-pc-3
-kakuyomu.jp##.widget-shareButtonIcons
-kakuyomu.jp##.widget-cheerCommentsForm-share
-kakuyomu.jp###episodeFooter-cheers
-kakuyomu.jp###episodeFooter-cheerComments
-kakuyomu.jp###episodeFooter-typoReports-panel
+kakuyomu.jp##div#react-mount
+kakuyomu.jp##section#episodeFooter-workReview
+kakuyomu.jp##p#episodeFooter-workReview-seeMore
+kakuyomu.jp##section#episodeFooter-workTags
 
-! Togetter：コメント欄・ログイン案内・フッターを非表示
-togetter.com##:matches-css-before(content):has-text(みんなのコメント)
-togetter.com##:has-text(ログインしてコメントしよう)
-togetter.com##:matches-attr(aria-label=/した/)
-togetter.com##footer
-togetter.com##footer nav
-togetter.com##footer [class*="copyright"]
