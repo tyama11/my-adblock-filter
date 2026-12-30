@@ -97,3 +97,11 @@ syosetu.com###hyouka
 kakuyomu.jp##.episodeFooter-section
 kakuyomu.jp##.js-cheer-recommendation-container
 kakuyomu.jp##.widget-shareButtonIcons
+
+! Togetter：コメント欄・ログイン案内・フッターを非表示
+togetter.com##:matches-css-before(content):has-text(みんなのコメント)
+togetter.com##:has-text(ログインしてコメントしよう)
+togetter.com##:matches-attr(aria-label=/した/)
+togetter.com##footer
+togetter.com##footer nav
+togetter.com##footer [class*="copyright"]
