@@ -166,3 +166,5 @@ hatena.ne.jp,hatelabo.jp##ul[role="tablist"]:has(> li[role="tab"].anond)
 hatena.ne.jp##aside[class$="_aside"]
 ! はてな：フッター
 hatena.ne.jp##footer[class$="_footer"]
+! はてなブックマーク：フッター
+b.hatena.ne.jp##div.footer:has(> .footer-inner)
