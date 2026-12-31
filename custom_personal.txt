@@ -86,24 +86,37 @@ jetstream.blog##figure:has(a[href*="/google-news-follow"])
 ! =====================================================================
 ! syosetu.com (小説家になろう)
 ! =====================================================================
-! Review / impression forms and jump link
+! ===== 小説家になろう =====
+! 広告枠
+syosetu.com##.c-ad
+
+! なろうパスの案内
+syosetu.com##.p-naroupass-prlink
+syosetu.com##.p-up-naroupass-prlink
+
+! レビュー・感想フォーム、ジャンプリンク
 syosetu.com###review
 syosetu.com###impression
 syosetu.com##.c-novel-feedback-form
 syosetu.com##.p-reaction__jumpnav
-! "Also read by bookmark users" recommendation box
-syosetu.com##.p-recommend
-! Ad slots & Narou Pass PR link
-syosetu.com##.c-ad
-syosetu.com##.p-up-naroupass-prlink
-syosetu.com##.p-new-impression
 syosetu.com##.p-reaction
+syosetu.com##.p-new-impression
+
+! ポイント評価欄
+syosetu.com###novel_hyouka
+syosetu.com###hyouka
+syosetu.com##.p-novelpoint
+syosetu.com##.c-novelpoint
+
+! ブックマークした人へのおすすめ
+syosetu.com##.p-recommend
+
+! 注意書き、誤字報告・情報提供リンク
 syosetu.com##.c-novel-attention
 syosetu.com##a[href*="/novelreport/input/"]
 syosetu.com##a[href*="/ihantsuhou/input/"]
-syosetu.com##.p-novelpoint
-syosetu.com##.c-novelpoint
-syosetu.com###hyouka
+! syosetu.com##.p-rankingtag
+! syosetu.com##.c-sns
 
 ! カクヨム：サイトのフッター
 kakuyomu.jp###globalFooter
