@@ -160,6 +160,7 @@ kakuyomu.jp###react-mount[data-kind="EPISODE"]
 kakuyomu.jp###episodeFooter-author
 ! 関連小説・ネクスト掲載小説・下部リンク
 kakuyomu.jp###episodeFooter-related
+kakuyomu.jp##div[class*="NewBox_padding-pt-m__"]:has(> ul[class*="RelatedWorks_list__"])
 ! アプリの案内
 kakuyomu.jp###episodeFooter-readWithApp
 kakuyomu.jp##div[class*="OpenInAppLink_openInAppLink__"]
