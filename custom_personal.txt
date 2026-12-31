@@ -148,6 +148,8 @@ syosetu.com##.p-up-home-news
 kakuyomu.jp##.widget-ad-touchLandscape
 kakuyomu.jp##.widget-ad-touchRectangle
 kakuyomu.jp###episode-bottomAd-touch
+kakuyomu.jp##div[class*="NewBox_padding-py-m__"]:has(> div > div > div[class*="WorkReviewButton_workReviewButton__"])
+kakuyomu.jp##div[class*="NewBox_padding-py-m__"]:has(> ul > li > div[class*="TextualWorkReviewItem_"])
 
 ! 応援エリアと共有ボタン
 kakuyomu.jp###episodeFooter-cheerSection
@@ -164,6 +166,11 @@ kakuyomu.jp###episodeFooter-readWithApp
 ||clarity.ms^$third-party
 ||connect.facebook.net^*/fbevents.js$third-party
 kakuyomu.jp###episodeFooter-work
+! カクヨム：書籍化情報
+kakuyomu.jp##div:has(> div > div > h3:has-text(書籍化情報))
+! カクヨム：ギフトを贈るボタン
+kakuyomu.jp##div[class*="WorkAuthorBox_"] button:has-text(ギフトを贈る)
+kakuyomu.jp##div[class*="NewBox_padding-pb-2s__"]:has(div[class*="WorkReviewButton_"])
 
 ! はてな：はてなID登録の案内
 hatena.ne.jp,hatenablog.com,hatenablog.jp,hateblo.jp,hatenadiary.com,hatenadiary.jp,hatelabo.jp##div[class$="_introduction"]:has(a[href*="hatena.ne.jp/register"])
