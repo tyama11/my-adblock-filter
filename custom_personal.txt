@@ -160,6 +160,8 @@ kakuyomu.jp###episodeFooter-recommendedWorksListAfter
 
 ! はてな：はてなID登録の案内
 hatena.ne.jp,hatenablog.com,hatenablog.jp,hateblo.jp,hatenadiary.com,hatenadiary.jp,hatelabo.jp##div[class$="_introduction"]:has(a[href*="hatena.ne.jp/register"])
+! はてな：トップのタブ一覧
+hatena.ne.jp,hatelabo.jp##ul[role="tablist"]:has(> li[role="tab"].anond)
 ! はてな：サイドバー全体
 hatena.ne.jp##aside[class$="_aside"]
 ! はてな：フッター
