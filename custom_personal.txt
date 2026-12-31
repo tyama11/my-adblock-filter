@@ -147,8 +147,9 @@ kakuyomu.jp###episodeFooter-cheerSection
 kakuyomu.jp###contentMain-readNextEpisodeWithApp
 ! カクヨム：おすすめレビュー
 kakuyomu.jp##div[class*="NewBox_padding-px-m__"]:has(> div > div > h2:has-text(おすすめレビュー))
-! カクヨム：新着おすすめレビュー
 kakuyomu.jp##div[class*="NewBox_padding-pt-m__"]:has(> div > h3:has-text(新着おすすめレビュー))
+! カクヨム：★で称える欄
+kakuyomu.jp##div[class*="NewBox_padding-py-m__"]:has(> div > h2:has-text(おすすめレビュー))
 
 ! カクヨム：関連小説
 kakuyomu.jp##div:has(> ul[class*="RelatedWorks_list__"])
