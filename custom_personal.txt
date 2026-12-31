@@ -158,6 +158,10 @@ kakuyomu.jp###episodeFooter-cheerSection
 kakuyomu.jp###react-mount[data-kind="EPISODE"]
 ! 作者情報と近況ノート
 kakuyomu.jp###episodeFooter-author
+! カクヨム：おすすめレビュー（★で称える）
+kakuyomu.jp##div[class*="Gap_direction-y__"]:has(> div > div[class*="WorkReviewButton_workReviewButton__"])
+! カクヨム：新着おすすめレビュー
+kakuyomu.jp##div:has(> ul > li > div[class*="TextualWorkReviewItem_textualWorkReviewItem__"])
 ! 関連小説・ネクスト掲載小説・下部リンク
 kakuyomu.jp###episodeFooter-related
 kakuyomu.jp##div[class*="NewBox_padding-pt-m__"]:has(> ul[class*="RelatedWorks_list__"])
