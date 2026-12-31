@@ -157,3 +157,10 @@ kakuyomu.jp##div[class*="OpenInAppLink_openInAppLink__"]
 ! カクヨム：エピソード下の関連小説
 kakuyomu.jp###episodeFooter-recommendedWorks
 kakuyomu.jp###episodeFooter-recommendedWorksListAfter
+
+! はてな：はてなID登録の案内
+hatena.ne.jp,hatenablog.com,hatenablog.jp,hateblo.jp,hatenadiary.com,hatenadiary.jp,hatelabo.jp##div[class$="_introduction"]:has(a[href*="hatena.ne.jp/register"])
+! はてな：サイドバー全体
+hatena.ne.jp##aside[class$="_aside"]
+! はてな：フッター
+hatena.ne.jp##footer[class$="_footer"]
