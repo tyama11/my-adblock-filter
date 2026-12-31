@@ -17,8 +17,6 @@
 ##figure:has(img[alt*="AppStore"])
 ##figure:has(img[alt*="App Store"])
 ! ===== 全サイト：SNSアイコンのリンク =====
-##a[href*="//x.com/"]:has(> img, > svg, > i)
-##a[href*="//twitter.com/"]:has(> img, > svg, > i)
 ##a[href*="facebook.com/"]:has(> img, > svg, > i)
 ##a[href*="instagram.com/"]:has(> img, > svg, > i)
 ##a[href*="open.spotify.com/show/"]:has(> img, > svg, > i)
