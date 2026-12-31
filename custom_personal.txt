@@ -16,6 +16,11 @@
 ##figure:has(img[alt*="Google Play"])
 ##figure:has(img[alt*="AppStore"])
 ##figure:has(img[alt*="App Store"])
+! ===== 全サイト：アプリのダウンロードバッジ =====
+##a[href*="//itunes.apple.com/"][href*="/app/"]:has(img, svg)
+##a[href*="//apps.apple.com/"]:has(img, svg)
+##a[href*="//play.google.com/store/apps/"]:has(img, svg)
+
 ! ===== 全サイト：SNSアイコンのリンク =====
 ##a[href*="facebook.com/"]:has(> img, > svg, > i)
 ##a[href*="instagram.com/"]:has(> img, > svg, > i)
