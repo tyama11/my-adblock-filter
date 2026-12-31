@@ -162,6 +162,8 @@ kakuyomu.jp###episodeFooter-author
 kakuyomu.jp###episodeFooter-related
 ! アプリの案内
 kakuyomu.jp###episodeFooter-readWithApp
+kakuyomu.jp##div[class*="OpenInAppLink_openInAppLink__"]
+kakuyomu.jp##a[href*="kakuyomu.go.link"]
 ! アクセス解析（Microsoft Clarity・Facebookピクセル）
 ||clarity.ms^$third-party
 ||connect.facebook.net^*/fbevents.js$third-party
