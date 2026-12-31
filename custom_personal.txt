@@ -113,3 +113,9 @@ kakuyomu.jp###react-mount-episode-footer-publication
 kakuyomu.jp###episodeFooter-cheerSection
 ! カクヨム：アプリで次のエピソードを読む
 kakuyomu.jp###contentMain-readNextEpisodeWithApp
+! カクヨム：おすすめレビュー
+kakuyomu.jp##div[class*="NewBox_padding-px-m__"]:has(> div > div > h2:has-text(おすすめレビュー))
+! カクヨム：関連小説
+kakuyomu.jp##div:has(> ul[class*="RelatedWorks_list__"])
+! カクヨム：アプリで開くバナー
+kakuyomu.jp##div[class*="OpenInAppLink_openInAppLink__"]
