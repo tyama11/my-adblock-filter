@@ -16,6 +16,25 @@
 ##figure:has(img[alt*="Google Play"])
 ##figure:has(img[alt*="AppStore"])
 ##figure:has(img[alt*="App Store"])
+! ===== 全サイト：SNSアイコンのリンク =====
+##a[href*="//x.com/"]:has(> img, > svg, > i)
+##a[href*="//twitter.com/"]:has(> img, > svg, > i)
+##a[href*="facebook.com/"]:has(> img, > svg, > i)
+##a[href*="instagram.com/"]:has(> img, > svg, > i)
+##a[href*="open.spotify.com/show/"]:has(> img, > svg, > i)
+##a[href*="youtube.com/@"]:has(> img, > svg, > i)
+##a[href*="youtube.com/channel/"]:has(> img, > svg, > i)
+##a[href*="youtube.com/playlist"]:has(> img, > svg, > i)
+##a[href*="news.google.com/publications"]:has(> img, > svg, > i)
+##a[href^="mailto:"]:has(> img, > svg, > i)
+
+! 共有ボタン
+##a[href*="twitter.com/intent/tweet"]
+##a[href*="facebook.com/sharer"]
+##a[href*="social-plugins.line.me"]
+
+! Jetstream：アイコンの並び全体
+jetstream.blog##div.wp-block-group:has(> figure > a[href*="x.com/blog_jetstream"])
 
 ! =====================================================================
 ! togetter.com (PC + Mobile UA)
