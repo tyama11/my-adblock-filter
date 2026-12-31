@@ -136,6 +136,8 @@ syosetu.com##a[href*="/ihantsuhou/input/"]
 syosetu.com##.c-novel-attention
 ! ページの上部へ
 syosetu.com##.c-navigater--totop
+! なろう：バナーとお知らせ
+syosetu.com##.p-up-home-news
  
 ! カクヨム：サイトのフッター
 kakuyomu.jp###globalFooter
