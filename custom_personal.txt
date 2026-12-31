@@ -168,3 +168,4 @@ hatena.ne.jp##aside[class$="_aside"]
 hatena.ne.jp##footer[class$="_footer"]
 ! はてなブックマーク：フッター
 b.hatena.ne.jp##div.footer:has(> .footer-inner)
+b.hatena.ne.jp##.entry-aside
