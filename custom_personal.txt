@@ -115,8 +115,8 @@ syosetu.com##.p-recommend
 syosetu.com##.c-novel-attention
 syosetu.com##a[href*="/novelreport/input/"]
 syosetu.com##a[href*="/ihantsuhou/input/"]
-! syosetu.com##.p-rankingtag
-! syosetu.com##.c-sns
+syosetu.com##.p-rankingtag
+syosetu.com##.c-sns
 
 ! カクヨム：サイトのフッター
 kakuyomu.jp###globalFooter
