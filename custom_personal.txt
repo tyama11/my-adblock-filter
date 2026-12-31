@@ -138,26 +138,27 @@ syosetu.com##.c-navigater--totop
 syosetu.com##.p-up-home-news
  
 ! カクヨム：サイトのフッター
-kakuyomu.jp###globalFooter
-! カクヨム：書籍の宣伝
-kakuyomu.jp###react-mount-episode-footer-publication
-! カクヨム：応援エリア全体
-kakuyomu.jp###episodeFooter-cheerSection
-! カクヨム：アプリで次のエピソードを読む
-kakuyomu.jp###contentMain-readNextEpisodeWithApp
-! カクヨム：おすすめレビュー
-kakuyomu.jp##div[class*="NewBox_padding-px-m__"]:has(> div > div > h2:has-text(おすすめレビュー))
-kakuyomu.jp##div[class*="NewBox_padding-pt-m__"]:has(div[class*="TextualWorkReviewItem_"])
-! カクヨム：★で称える欄
-kakuyomu.jp##div[class*="NewBox_padding-py-m__"]:has(> div > h2:has-text(おすすめレビュー))
+! ===== カクヨム：エピソードページ =====
+! 広告（本文の上・下・作者欄の下）
+kakuyomu.jp##.widget-ad-touchLandscape
+kakuyomu.jp##.widget-ad-touchRectangle
+kakuyomu.jp###episode-bottomAd-touch
 
-! カクヨム：関連小説
-kakuyomu.jp##div:has(> ul[class*="RelatedWorks_list__"])
-! カクヨム：アプリで開くバナー
-kakuyomu.jp##div[class*="OpenInAppLink_openInAppLink__"]
-! カクヨム：エピソード下の関連小説
-kakuyomu.jp###episodeFooter-recommendedWorks
-kakuyomu.jp###episodeFooter-recommendedWorksListAfter
+! 応援エリアと共有ボタン
+kakuyomu.jp###episodeFooter-cheerSection
+
+! 作家にギフトを贈る・サポーター一覧
+kakuyomu.jp###react-mount[data-kind="EPISODE"]
+! 作者情報と近況ノート
+kakuyomu.jp###episodeFooter-author
+! 関連小説・ネクスト掲載小説・下部リンク
+kakuyomu.jp###episodeFooter-related
+! アプリの案内
+kakuyomu.jp###episodeFooter-readWithApp
+! アクセス解析（Microsoft Clarity・Facebookピクセル）
+||clarity.ms^$third-party
+||connect.facebook.net^*/fbevents.js$third-party
+kakuyomu.jp###episodeFooter-work
 
 ! はてな：はてなID登録の案内
 hatena.ne.jp,hatenablog.com,hatenablog.jp,hateblo.jp,hatenadiary.com,hatenadiary.jp,hatelabo.jp##div[class$="_introduction"]:has(a[href*="hatena.ne.jp/register"])
